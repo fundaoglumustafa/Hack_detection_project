@@ -1,0 +1,8 @@
+IF DB_ID(N'FpsAntiCheatDB') IS NULL
+BEGIN
+    CREATE DATABASE FpsAntiCheatDB;
+END
+GO
+
+USE FpsAntiCheatDB;
+GO
