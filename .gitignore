@@ -1,0 +1,18 @@
+# Ortam değişkenleri (DB şifreleri vb.)
+.env
+
+# Python önbellek ve sanal ortam
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# IDE ayarları
+.vscode/
+.idea/
+
+# Sistem ve log dosyaları
+.DS_Store
+Thumbs.db
+*.log
